@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaWeb Studio - Módulo 6</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Archivo CSS externo -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Encabezado principal de la página -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">NovaWeb Studio</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+
+        <!-- Sección principal con imagen de fondo -->
+        <section class="hero text-white text-center">
+            <div class="hero-overlay">
+                <div class="container">
+                    <h1>Panel de Proyectos Web</h1>
+                    <p class="lead">
+                        Revisión básica de servicios, proyectos y estado de trabajo usando JavaScript.
+                    </p>
+                    <button class="btn btn-warning btn-lg" onclick="revisarTodo()">Revisar todo</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de herramientas del panel -->
+        <section class="container my-5">
+            <h2 class="text-center mb-4">Herramientas del panel</h2>
+
+            <div class="row g-4">
+
+                <article class="col-md-4">
+                    <div class="card h-100 shadow">
+                        <img src="images/hero2.jpg" class="card-img-top" alt="Código JavaScript">
+                        <div class="card-body">
+                            <h5 class="card-title">Estado del proyecto</h5>
+                            <p class="card-text">
+                                Revisa el avance de un proyecto y decide si está listo, en progreso o atrasado.
+                            </p>
+                            <button class="btn btn-primary" onclick="evaluarProyecto()">Evaluar proyecto</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-md-4">
+                    <div class="card h-100 shadow">
+                        <img src="images/javascript.jpg" class="card-img-top" alt="JavaScript">
+                        <div class="card-body">
+                            <h5 class="card-title">Lista de servicios</h5>
+                            <p class="card-text">
+                                Muestra los servicios disponibles recorriendo un arreglo con JavaScript.
+                            </p>
+                            <button class="btn btn-success" onclick="mostrarServicios()">Mostrar servicios</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-md-4">
+                    <div class="card h-100 shadow">
+                        <img src="images/proyecto1.jpg" class="card-img-top" alt="Proyecto web">
+                        <div class="card-body">
+                            <h5 class="card-title">Ficha del cliente</h5>
+                            <p class="card-text">
+                                Presenta información guardada dentro de un objeto JavaScript.
+                            </p>
+                            <button class="btn btn-dark" onclick="mostrarObjeto()">Ver ficha</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Sección para alcance y clausuras -->
+        <section class="container my-5">
+            <div class="row g-4">
+
+                <section class="col-md-6">
+                    <div class="info-box">
+                        <h3>Alcance de variables</h3>
+                        <p>
+                            Compara una variable general del sitio con una variable creada dentro de una función.
+                        </p>
+                        <button class="btn btn-outline-primary" onclick="probarAlcance()">Probar alcance</button>
+                    </div>
+                </section>
+
+                <section class="col-md-6">
+                    <div class="info-box">
+                        <h3>Contador de revisiones</h3>
+                        <p>
+                            Usa una clausura para recordar cuántas veces se ha presionado el botón.
+                        </p>
+                        <button class="btn btn-outline-success" onclick="probarClausura()">Probar contador</button>
+                    </div>
+                </section>
+
+            </div>
+        </section>
+
+        <!-- Sección donde se muestran los resultados -->
+        <section class="container my-5">
+            <h2 class="text-center mb-4">Resultado</h2>
+
+            <div id="resultado" class="resultado">
+                Presiona uno de los botones para ver la información generada por JavaScript.
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="bg-primary text-white text-center p-3">
+        <p class="mb-0">Proyecto creado por Mario Baez - Tarea 6.1</p>
+    </footer>
+
+    <!-- Archivo JavaScript externo -->
+    <script src="js/script.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

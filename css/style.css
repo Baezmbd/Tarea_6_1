@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef3f8;
+    color: #1f2937;
+}
+
+.hero {
+    background-image: url("../images/hero1.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 430px;
+}
+
+.hero-overlay {
+    min-height: 430px;
+    background-color: rgba(0, 20, 60, 0.72);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-weight: bold;
+    font-size: 3rem;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: auto;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+.info-box {
+    background-color: white;
+    border-left: 6px solid #0d6efd;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.resultado {
+    background-color: white;
+    border-left: 6px solid #198754;
+    border-radius: 12px;
+    padding: 25px;
+    min-height: 120px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+button {
+    margin-top: 10px;
+}
+
+footer {
+    margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.1rem;
+    }
+
+    .hero {
+        min-height: 360px;
+    }
+
+    .hero-overlay {
+        min-height: 360px;
+    }
+
+    .card-img-top {
+        height: 160px;
+    }
+}
